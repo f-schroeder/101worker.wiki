@@ -1,0 +1,9 @@
+This page is under construction.
+
+The idea is to move important documentation of modules to this wiki.
+
+At this point, some modules use a README file; some other modules lack documentation.
+
+List of wiki-documented modules:
+
+* [Module wiki2tagclouds](Module wiki2tagclouds) 
