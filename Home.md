@@ -6,3 +6,9 @@ Here is an index of resources on the 101worker wiki:
 
 * [101worker logs](http://worker.101companies.org/logs/)
 * [101worker Modules](wiki/Modules)
+
+Other resources:
+
+* [101companies Resources](http://101companies.org/index.php/101companies:Resources)
+* [101companies on Tumblr](http://101companies.tumblr.com/)
+* [101companies on Twitter](http://twitter.com/101companies)
