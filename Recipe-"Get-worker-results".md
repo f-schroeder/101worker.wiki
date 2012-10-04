@@ -6,8 +6,9 @@ Get a local 101worker copy which resembles the state of the actual 101worker
 
 Follow these steps:
 
-* Git pull 101worker, if necessary.
+* Git clone 101worker, if necessary.
 * Change directory to 101worker directory.
+* Git pull, to be up-to-date, if necessary.
 * Run "make download" to get all remote results.
 
 This recipe specifically obtains these remote results (next to the 101worker directory):
