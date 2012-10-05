@@ -13,5 +13,3 @@ Other resources:
 * [101wiki](http://101companies.org)
 * [101companies Resources](http://101companies.org/index.php/101companies:Resources)
 * [101companies FAQ](http://101companies.org/index.php/101companies:FAQ)
-* [101companies on Tumblr](http://101companies.tumblr.com/)
-* [101companies on Twitter](http://twitter.com/101companies)
