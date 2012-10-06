@@ -1,6 +1,6 @@
-# Headline
+# Summary
 
-Get a local 101worker copy which resembles the state of the actual 101worker
+Get a local 101worker copy which resembles the state of the actual 101worker.
 
 # Description
 
