@@ -8,13 +8,15 @@ https://github.com/101companies/101worker/tree/master/modules/summary101meta
 
 # Dependencies
 
-Input:
+## Input
+
 * Module matches101meta
 * Module predicates101meta
 * Module fragments101meta
 * Module metrics101meta
 
-Output:
+## Output
+
 * [Module index101meta](Module index101meta): continues aggregation at the directory level
 
 # Sample
