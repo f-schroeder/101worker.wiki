@@ -8,6 +8,8 @@ https://github.com/101companies/101worker/tree/master/modules/wiki2tagclouds
 
 # Dependencies
 
+## Input
+
 * [Module wiki2json](Module wiki2json): generates JSON data processed by the present module
 
 # Description
