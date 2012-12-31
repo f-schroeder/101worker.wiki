@@ -8,6 +8,8 @@ https://github.com/101companies/101worker/tree/master/modules/index101meta
 
 # Dependencies
 
+## Input
+
 * [Module summary101meta](Module summary101meta): generates JSON data processed by the present module
 
 # Sample
