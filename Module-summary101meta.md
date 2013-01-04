@@ -6,16 +6,18 @@ Aggregate scattered metadata, metrics, et al. per file
 
 https://github.com/101companies/101worker/tree/master/modules/summary101meta
 
-# Dependencies
+# Input
 
-## Input
+* http://data.101companies.org/dumps/matches.json as prepared by [Module matches101meta](Module matches101meta)
+* http://data.101companies.org/dumps/predicates.json as prepared by [Module predicates101meta](Module predicates101meta)
+* http://data.101companies.org/dumps/fragments.json as prepared by [Module fragments101meta](Module fragments101meta)
+* *.metrics.json files in 101repo as prepared by [Module metrics101meta](Module metrics101meta)
 
-* Module matches101meta
-* Module predicates101meta
-* Module fragments101meta
-* Module metrics101meta
+# Output
 
-## Output
+* *.summary.json files in 101repo
+
+# Clients
 
 * [Module index101meta](Module index101meta): continues aggregation at the directory level
 
