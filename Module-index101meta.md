@@ -6,11 +6,17 @@ Aggregate metadata, metrics, et al. per directory in one file index.json
 
 https://github.com/101companies/101worker/tree/master/modules/index101meta
 
-# Dependencies
+# Input
 
-## Input
+* *.summary.json files per 101repo file as prepared by [Module summary101meta](Module summary101meta)
 
-* [Module summary101meta](Module summary101meta): generates JSON data processed by the present module
+# Output
+
+* *.index.json files per 101repo directory
+
+# Clients
+
+* 101explorer
 
 # Sample
 
