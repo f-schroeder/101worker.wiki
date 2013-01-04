@@ -1,6 +1,6 @@
 # Headline
 
-Matching of 101meta rules with predicates against 101repo
+Matching of 101meta rules with predicate conditions against 101repo
 
 # Source code
 
