@@ -6,6 +6,7 @@ At this point, some modules use a README file; some other modules lack documenta
 
 List of wiki-documented modules:
 
+* [Module rules101meta](Module rules101meta) 
 * [Module summary101meta](Module summary101meta) 
 * [Module index101meta](Module index101meta) 
 * [Module wiki2tagclouds](Module wiki2tagclouds) 
