@@ -15,7 +15,7 @@ https://github.com/101companies/101worker/tree/master/modules/summary101meta
 
 # Output
 
-* *.summary.json files in 101repo
+* *.summary.json files per 101repo file
 
 # Clients
 
