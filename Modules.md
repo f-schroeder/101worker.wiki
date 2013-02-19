@@ -7,6 +7,7 @@ At this point, some modules use a README file; some other modules lack documenta
 List of wiki-documented modules:
 
 * [Module rules101meta](Module rules101meta) 
+* [Module resolve101meta](Module resolve101meta) 
 * [Module matches101meta](Module matches101meta) 
 * [Module predicates101meta](Module predicates101meta) 
 * [Module geshi101meta](Module geshi101meta) 
