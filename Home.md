@@ -7,9 +7,3 @@ Here is an index of resources on the 101worker wiki:
 * [101worker Logs](http://worker.101companies.org/logs/)
 * [101worker Recipes](wiki/Recipes)
 * [101worker Modules](wiki/Modules)
-
-Other resources:
-
-* [101wiki](http://101companies.org)
-* [101companies Resources](http://101companies.org/index.php/101companies:Resources)
-* [101companies FAQ](http://101companies.org/index.php/101companies:FAQ)
