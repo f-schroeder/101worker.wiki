@@ -15,3 +15,4 @@ List of wiki-documented modules:
 * [Module summary101meta](Module summary101meta) 
 * [Module index101meta](Module index101meta) 
 * [Module wiki2tagclouds](Module wiki2tagclouds) 
+* [Module themesExtractor](Module themesExtractor) 
