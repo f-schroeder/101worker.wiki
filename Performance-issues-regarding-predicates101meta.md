@@ -43,6 +43,10 @@ It would be necessary to create a new module that copies the results into the pe
 
 ## Results
 
+### First results
+
+__These results were created before fixing several predicates. The Exceptions that were thrown slowed things down considerably. Also, this might be the reason why there is so little difference between reading from an HDD and an Ramdisk.__
+
 First results are discouraging. For creating the ram disks, the article on [ubuntuusers.de](http://wiki.ubuntuusers.de/RAM-Disk_erstellen) (german website) was used. The machine used for testing contained 4GB of RAM.
 Commands to create the ram disks were:
 
@@ -64,3 +68,35 @@ Raw output data can be found here:
 
 
 The data suggests one of two things - either I made __a mistake when gathering the data__ (in the sense that no ramdisk was used, but instead the normal HDD) or the __performance is not limited by IO operations__. 
+
+
+
+# Multithreading matches101.py
+
+## General idea
+
+Since things are done one file at a time, it should be faster to try to check multiple files at the same time. So, a ThreadPool might be an option.
+
+## First results
+
+For the ThreadPool, a sample on [StackOverflow](http://stackoverflow.com/questions/3033952/python-thread-pool-similar-to-the-multiprocessing-pool) was used. Changes in matches101 looked like this:
+
+```python
+    pool = ThreadPool(5)
+
+    print "Matching 101meta metadata on 101repo (phase \"" + str(phase)+ "\")."
+    for root, dirs, files in os.walk(os.path.join(const101.sRoot, "contributions")):
+        if not root.startswith(os.path.join(const101.sRoot, ".git")+os.sep):
+            for basename in files:
+                noFiles += 1
+                if not basename in [".gitignore"]:
+                    dirname = root[len(const101.sRoot)+1:]
+                    pool.add_task(handleFile, phase, dirname, basename, suffix)
+                    #handleFile(phase, dirname, basename, suffix)
+    sys.stdout.write('\n')
+
+    pool.wait_completion()
+```
+
+Results are summarized in the following chart:
+![perf_multithreaded geaendert](https://f.cloud.github.com/assets/1643263/405356/584ace34-a9d1-11e2-9c9b-b59850e56a52.png)
